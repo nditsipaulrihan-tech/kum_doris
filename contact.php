@@ -27,7 +27,7 @@ if(isset($_POST['send'])){
 
           // mail sending
 
-          $to = "sexymosquito08@gmail.com";
+          $to = "dorismbeuhkum@gmail.com";
           $from = $subject;
           $headers = "From: $from\r\nReply-To: $email\r\n";
           $body = "Name: $name\nEmail: $email\nSubject: $subject\nMessage:\n$message";
