@@ -1,0 +1,96 @@
+.top-bar {
+  background: white;
+  padding: 14px 18px;
+  border-radius: 0.8rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.search-form {
+  width: 100%;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  background: #f8fafc;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.search-box input[type="text"]:focus {
+  border-color: rgb(214, 167, 119);
+  background: #ffffff;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  background: rgb(214, 167, 119);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.search-box button:hover {
+  background: rgb(185, 138, 90);
+}
+
+.search-box .reset-btn {
+  padding: 10px 16px;
+  background: #6c757d;
+  color: white;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.search-box .reset-btn:hover {
+  background: #5a6268;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  background: white;
+  padding: 30px;
+  border-radius: 0.8rem;
+  text-align: center;
+  color: #64748b;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box button, .search-box .reset-btn {
+    justify-content: center;
+  }
+}
+/* @media (max-width: 768px) {}
+@media (max-width: 768px) {} */

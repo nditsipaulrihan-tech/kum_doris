@@ -1,0 +1,97 @@
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* Center the form horizontally */
+  align-items: flex-start; /* Align form to the top vertically */
+  padding: 30px 20px;
+  min-width: 0;
+}
+
+main form {
+  background: white;
+  border-radius: 0.8rem; /* Slightly larger radius for a modern feel */
+  padding: 25px;
+  width: 100%;
+  max-width: 600px; /* Optimal width for a form */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  height: auto;
+}
+
+main form h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.8rem;
+}
+
+main form h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #34495e;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #eceff1;
+  padding-bottom: 8px;
+}
+
+main form .form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+main form .form-group label {
+  font-size: 1rem;
+  color: #34495e;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+main form .form-group .input {
+  border: 1px solid #dcdde1;
+  width: 100%;
+  background: rgb(245, 246, 250);
+  border-radius: 0.4rem;
+  color: black;
+  outline: none;
+  padding: 12px;
+  margin-top: 4px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+main form .form-group .input:focus {
+  border-color: rgb(214, 167, 119);
+  background-color: #ffffff;
+}
+
+/* Submit button */
+main form button[type="submit"] {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 0.6rem;
+  border: none;
+  outline: none;
+  background: rgb(214, 167, 119);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-top: 25px;
+}
+
+main form button[type="submit"]:hover {
+  background-color: rgb(185, 138, 90);
+  transform: translateY(-1px);
+}
+
+main form button[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+@media (max-width:768px) {
+  main form {
+    max-width: 100%; /* Form takes full width on small screens */
+    padding: 20px;
+  }
+}

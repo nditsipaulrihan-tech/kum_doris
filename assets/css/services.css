@@ -1,0 +1,184 @@
+
+/* Styling Services */
+
+main{
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0 10%;
+}
+
+main ul{
+  list-style-type: none;
+  display: contents;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 0;
+  font-size: 1em;
+}
+
+.my-s{
+  display: flex;
+  margin: 0;
+  justify-content: center;
+}
+
+.my-s div{
+  margin: 8px;
+  background: oldlace;
+  box-shadow: 0 4px 8px black;
+  font-size: 1.2rem;
+  width: 30%;
+  border-radius: 0.6rem;
+  /* position: relative; */
+}
+
+.my-s h3{
+  font-size: 0.9rem;
+  margin: 8px 0 0 0;
+}
+
+.my-s img{
+  height: 200px;
+  width: 100%;
+  border-radius: 0.6rem 0.6rem 0 0;
+}
+
+.my-s p{
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.my-s li{
+  margin: 4px 8px;
+}
+
+.my-s button{
+  color: white;
+  background-color: rgb(172, 131, 90);
+  border: none;
+  border-radius: 0.3em;
+  width: 70%;
+  height: 30px;
+  margin: 8px 0;
+}
+
+.g-e{
+  background: white;
+  border-radius: 0.6rem;
+  margin: 8px;
+  padding: 10px;
+}
+
+.g-e button{
+  color: white;
+  background-color: rgb(172, 131, 90);
+  border: none;
+  border-radius: 0.3em;
+  width: 30%;
+  height: 30px;
+  margin: 8px 0;
+}
+
+/* Styling responsiveness */
+
+@media (max-width:1200px) {
+  /* main{
+    margin: 0 5%;
+  } */
+
+  .my-s{
+    flex-wrap: wrap;
+  }
+
+  .my-s div{
+    width: 45%;
+    min-width: 280px;
+    margin: 10px auto;
+  }
+
+  .g-e{
+    margin: 8px 2%;
+  }
+}
+
+@media (max-width:768px) {
+  body ul{
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  main{
+    margin: 0 7%;
+    font-size: 1.2rem;
+  }
+
+  .my-s{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .my-s div{
+    width: 90%;
+    max-width: 380px;
+    margin: 10px 0;
+  }
+
+  .g-e{
+    margin: 8px 2%;
+    padding: 10px 4%;
+  }
+
+  .g-e button{
+    width: 90%;
+    max-width: 220px;
+  }
+}
+@media (max-width:480px) {
+  main{
+    margin: 0 2%;
+  }
+  .my-s div{
+    width: 70%;
+    margin: 8px 0;
+  }
+
+  .my-s img{
+    height: 180px;
+  }
+
+  .my-s p,
+  .my-s li{
+    font-size: 1rem;
+  }
+
+  .my-s button,
+  .g-e button{
+    width: 90%;
+  }
+
+  .g-e{
+    margin: 8px 0;
+    padding: 10px 3%;
+  }
+
+  body ul{
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width:320px) {
+  main{
+    margin: 0 1%;
+  }
+  .my-s h3{
+    font-size: 0.85rem;
+  }
+
+  .my-s p,
+  .my-s li{
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,354 @@
+main{
+  margin: 0 10%;
+}
+/* Styling The Diary */
+
+.the{
+  display: flex;
+  background: white;
+  border-radius: 0.6rem;
+  margin: 8px;
+}
+
+.the div{
+  margin: 3% 3% ;
+}
+
+.the img{
+  height: 330px;
+  width: 240px;
+  margin-left: 5%;
+  border-radius: 0.6rem;
+}
+
+.the h2{
+  font-size: 2.2rem;
+  margin: 10px 0;
+}
+
+.the p{
+  font-size: 2rem;
+  margin: 10px;
+}
+
+.the button{
+  margin: 10px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.6rem;
+  background: rgb(172, 131, 90);
+  color: white;
+  border: none;
+}
+
+.the-des{
+  text-align: center;
+  margin: 8px;
+  padding: 8px;
+}
+
+.the-des p{
+  font-size: 1.5rem;
+  margin: 10px;
+}
+
+.th-wh{
+  display: flex;
+  margin: 8px;
+  justify-content: center;
+}
+
+
+.th-wh div{
+  width: 30%;
+  background: oldlace;
+  box-shadow: 0 4px 10px black;
+  margin: 8px;
+  text-align: center;
+  border-radius: 0.6rem;
+  padding: 8px;
+  font-size: 1.3rem;
+}
+
+.th-wh ul{
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0 4px;
+  font-size: 1.5rem;
+  margin: 10% 0;
+}
+
+.get{
+  margin: 8px;
+  padding: 10px;
+  text-align: center;
+  background: white;
+  border-radius: 0.6rem;
+}
+
+.get h2{
+  margin: 10px 0;
+}
+
+.get h3{
+  margin: 10px 0;
+}
+
+.get button{
+  margin: 10px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.6rem;
+  background: rgb(172, 131, 90);
+  color: white;
+  border: none;
+}
+
+/* Styling Clarity */
+
+.ch{
+  display: flex;
+  background: white;
+  border-radius: 0.6rem;
+  margin: 8px 10%;
+}
+
+.ch div{
+  margin: 3% 5%;
+}
+
+.ch img{
+  height: 330px;
+  width: 230px;
+  margin-left: 5%;
+  border-radius: 0.6rem;
+}
+
+.ch h2{
+  font-size: 2.2rem;
+  margin: 40px 0 10px 0;
+}
+
+.ch p{
+  font-size: 2rem;
+  margin: 20px 10px;
+}
+
+.ch button{
+  margin: 10px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.6rem;
+  background: rgb(172, 131, 90);
+  color: white;
+  border: none;
+}
+
+.ch-des{
+  text-align: center;
+  margin: 8px;
+  padding: 8px;
+}
+
+.ch-des p{
+  font-size: 1.5rem;
+  margin: 10px;
+}
+
+.ch-wh{
+  display: flex;
+  margin: 8px;
+  justify-content: center;
+}
+
+
+.ch-wh div{
+  width: 45%;
+  background: oldlace;
+  box-shadow: 0 4px 8px black;
+  margin: 8px;
+  text-align: center;
+  border-radius: 0.6rem;
+  padding: 8px;
+  font-size: 1.3rem;
+}
+
+.ch-wh h3{
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.ch-wh ul{
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0 4px;
+  font-size: 1.5rem;
+  margin:  0;
+}
+
+.ch-note{
+  margin: 8px;
+  padding: 10px;
+  text-align: center;
+  background: white;
+  border-radius: 0.6rem;
+}
+
+.ch-note h2{
+  margin: 10px 0;
+}
+
+.ch-note button{
+  margin: 10px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.6rem;
+  background: rgb(172, 131, 90);
+  color: white;
+  border: none;
+  width: 20%;
+}
+
+/* Styling responsiveness */
+
+@media (max-width:1200px) {
+  .the, .ch{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .the div, .ch div{
+    margin: 20px 0;
+  }
+
+  .the img, .ch img{
+    margin: 10px auto;
+    width: min(100%, 230px);
+    height: auto;
+  }
+
+  .the img{
+    width: 225px;
+  }
+
+  .th-wh, .ch-wh{
+    flex-wrap: wrap;
+  }
+
+  .th-wh div, .ch-wh div{
+    width: 45%;
+    min-width: 260px;
+    margin: 10px auto;
+  }
+
+  .ch-note button{
+    width: 40%;
+    min-width: 200px;
+  }
+}
+
+@media (max-width:768px) {
+  body ul{
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  main{
+    font-size: 1.1rem;
+    letter-spacing: 0.1px;
+    word-spacing: 1px;
+    margin: 0 7%;
+  }
+
+  .the h2, .ch h2{
+    font-size: 1.8rem;
+    margin: 0;
+  }
+
+  .the img, .ch img{
+    height: 260px;
+    margin: 0;
+  }
+
+  .the p, .the-des p, .ch p, .ch-des p{
+    font-size: 1.2rem;
+  }
+
+  .the:nth-child(2), .ch:nth-child(2){
+    margin-top: 0;
+  }
+
+  .th-wh, .ch-wh{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .th-wh div, .ch-wh div{
+    width: 90%;
+    max-width: 380px;
+    margin: 10px 0;
+  }
+
+  .ch-note button{
+    width: 90%;
+    max-width: 220px;
+  }
+}
+
+@media (max-width:480px) {
+  main{
+    margin: 0 3%;
+  }
+  .the, .ch{
+    margin: 8px 0;
+  }
+
+  .the img, .ch img{
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+  }
+
+  .the h2, .ch h2{
+    font-size: 1.5rem;
+  }
+
+  .the p, .the-des p, .ch p, .ch-des p{
+    font-size: 1rem;
+    margin: 8px 0;
+  }
+
+  .the button, .get button, .ch button, .ch-note button{
+    width: 90%;
+    margin: 10px 0;
+  }
+
+  .th-wh div, .ch-wh div{
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .th-wh ul, .ch-wh ul{
+    justify-content: center;
+  }
+
+  body ul{
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width:320px) {
+  main{
+    margin: 0 1%;
+  }
+  .the h2, .ch h2{
+    font-size: 1.3rem;
+  }
+
+  .the p, .the-des p, .ch p, .ch-des p{
+    font-size: 0.95rem;
+  }
+}

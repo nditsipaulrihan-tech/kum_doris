@@ -1,0 +1,71 @@
+form {
+  border-radius: 0.4rem;
+  width: 100%;
+  max-width: 500px;
+  padding: 20px 30px;
+  font-size: 1.2rem;
+  background: rgb(186, 162, 130);
+  box-shadow: 0 1px 5px black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  /* margin: 0 1%; */
+}
+form .formg {
+  margin-bottom: 15px;
+}
+form h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+form label {
+  display: block;
+  margin-bottom: 5px;
+}
+form .input {
+  border-radius: 0.6rem;
+  width: 96%;
+  padding: 8px;
+  border: none;
+}
+form button {
+  color: black;
+  background: oldlace;
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 8px 0;
+  font-size: 1.4rem;
+  border-radius: 0.6rem;
+  text-align: center;
+  align-self: center;
+}
+form button:hover {
+  transform: scale(1.05);
+}
+
+span {
+  color: red;
+  padding: 10px auto;
+  margin-top: 4px;
+}
+
+center {
+  width: 100%;
+  padding: 8px 0;
+}
+
+a {
+  color: rgb(214, 167, 119);
+}
+a:visited, a:active {
+  color: rgb(214, 167, 119);
+}
+
+@media (max-width: 480px) {
+  form{
+    width: 95vw;
+  }
+}

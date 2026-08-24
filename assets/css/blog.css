@@ -1,0 +1,143 @@
+/* Styling Blog */
+
+main {
+  /* flex: 1; */
+  padding: 30px 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; /* Centers main area neatly */
+}
+
+/* Fluid responsive CSS Grid for Posts Container */
+.main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  align-content: start;
+}
+
+/* Post Card Styling */
+.post {
+  background: white;
+  border-radius: 0.8rem;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-width: 0;
+}
+
+.post:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.post h3 {
+  font-size: 1.25rem;
+  color: #2c3e50;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+/* flex layout for image and text content inside the post card */
+.etc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: start;
+  flex: 1;
+}
+
+.post .img {
+  width: 100%;
+  height: 200px;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.post img {
+  /* width: 100%; */
+  height: 100px;
+  object-fit: cover;
+  border-radius: 0.6rem;
+  transition: transform 0.3s ease;
+}
+
+.post:hover img {
+  transform: scale(1.05);
+}
+
+.post .bloga {
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.post .desc {
+  color: #555;
+  line-height: 1.45;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.post a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0056b3;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.post a:hover {
+  color: #003d80;
+  text-decoration: underline;
+}
+
+
+/* Styling responsiveness */
+
+@media (max-width:1050px) {
+  main {
+    padding: 25px 15px;
+  }
+}
+@media (max-width:600px) {
+  .main {
+    grid-template-columns: 1fr; /* Single column on phones */
+  }
+
+  .etc {
+    grid-template-columns: 100px 1fr; /* Slightly smaller image on narrow phones */
+  }
+
+  .post .img {
+    width: 100%;
+    /* height: 130px; */
+    text-align: center;
+  justify-content: center;
+  align-items: center;
+  }
+}
+@media (max-width:400px) {
+  .etc {
+    grid-template-columns: 1fr; /* Stack image on top of description on very small screens */
+    justify-items: center;
+  }
+
+  .post .img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .post img{
+    height: 180px;
+  }
+}

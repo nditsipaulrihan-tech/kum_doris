@@ -1,0 +1,169 @@
+main {
+  margin: 0 10%;
+}
+/* Styling Article */
+
+.blog_post{
+  background: white;
+  border-radius: .6rem;
+  height: auto;
+  padding: 15px;
+  font-size: 1.4rem;
+  margin: 8px 8%;
+  
+}
+
+.blog_post > a{
+  color: blue;
+}
+
+.blog_post .bpost{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 10%;
+  text-align: center;
+}
+
+.blog_post h2{
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.blog_post p{
+  margin: 4px 0;
+  padding: 4px;
+}
+
+.blog_post .desc{
+  color: gray;
+  font-size: 1.2em;
+}
+
+.blog_post img{
+  height: 260px;
+  border-radius: .6rem;
+  /* aspect-ratio: 2/3; */
+}
+
+.img-container{
+  justify-content: center;
+  /* min-height: 200px; */
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.blog_post blockquote{
+  padding: 8px;
+  border-radius: .6rem;
+  border-left: 6px solid orange;
+  margin: 8px 2%;
+  background: rgba(247, 214, 158, 0.752);
+}
+
+.blog_com{
+  margin: 8px 0;
+  align-items: center;
+}
+
+.blog_com .comments{
+  background: oldlace;
+  border-radius: .6rem;
+  margin: 8px 12%;
+  padding: 8px;
+}
+
+.blog_com .com{
+  background: white;
+  border-radius: .6rem;
+  padding: 8px;
+  margin-bottom: 4px;
+}
+
+.blog_com button{
+  margin: 0 25%;
+  width: 50%;
+  text-align: center;
+  padding: 4px 0;
+}
+
+.blog_com p{
+  margin: 4px 0;
+}
+
+/* Styling responsiveness */
+
+@media (max-width:1050px) {
+  .blog_post .bpost{
+    margin: 8px 6%;
+  }
+}
+
+@media (max-width:768px) {
+  main{
+    margin: 0 7%;
+  }
+  .blog_post{
+    margin: 8px 3%;
+  }
+
+  .blog_post .bpost{
+    flex-direction: column;
+    align-items: center;
+    margin: 8px 4%;
+  }
+
+  .blog_com button{
+  margin: 0 35%;
+  width: 30%;
+}
+}
+
+@media (max-width:600px) {
+  .blog_post{
+    margin: 8px 2%;
+  }
+
+  .blog_post img{
+  height: 190px;
+}
+
+   .blog_com .comments{
+    margin: 8px 4%;
+  }
+}
+
+@media (max-width:480px) {
+  main{
+    margin: 0 2%;
+  }
+  body{
+    background-attachment: scroll;
+    background-attachment: fixed;
+  }
+
+  .blog_com .comments{
+    margin: 8px 3%;
+  }
+
+  .blog_com button{
+    margin: 0 20%;
+    width: 60%;
+  }
+
+  .blog_post img{
+  height: 140px;
+}
+}
+
+@media (max-width:330px) {
+  main{
+    margin: 0 1%;
+  }
+  .blog_post{
+    margin: 8px 0;
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,74 @@
+.preview-card {
+      background: white;
+      border-radius: 0.8rem;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .preview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .back-btn {
+      color: #3182ce;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .preview-img {
+      /* width: 100%; */
+      max-height: 380px;
+      object-fit: cover;
+      border-radius: 0.6rem;
+      margin: 15px 0;
+    }
+
+    .preview-card img{
+      display: block;
+      margin: 0 auto;
+      border-radius: .6rem;
+    }
+
+    .action-bar {
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pub-btn {
+      background: #319795;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .del-btn {
+      background: #e53e3e;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .del-confirm-box {
+      display: none;
+      gap: 10px;
+      align-items: center;
+      background: #fed7d7;
+      padding: 10px 15px;
+      border-radius: 0.5rem;
+    }
+    .del-confirm-box.active { display: flex; }
+    .btn-yes { background: #e53e3e; color: white; border: none; padding: 8px 16px; border-radius: 0.4rem; cursor: pointer; font-weight: bold; }
+    .btn-cancel { background: #718096; color: white; border: none; padding: 8px 16px; border-radius: 0.4rem; cursor: pointer; font-weight: bold; }

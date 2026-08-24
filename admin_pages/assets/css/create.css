@@ -1,0 +1,116 @@
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 20px;
+  min-width: 0;
+}
+
+main form {
+  background: white;
+  border-radius: 0.6rem;
+  padding: 25px;
+  width: 100%;
+  max-width: 800px; /* Perfect reading length */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  height: auto;
+}
+
+main form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #2c3e50;
+  font-size: 1.8rem;
+}
+
+main form .form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+main form .form-group label {
+  font-size: 1rem;
+  color: #34495e;
+  margin-bottom: 5px;
+}
+
+main form .form-group .input {
+  border: 1px solid #dcdde1;
+  width: 100%;
+  background: rgb(245, 246, 250);
+  border-radius: 0.4rem;
+  color: black;
+  outline: none;
+  padding: 12px;
+  margin-top: 4px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+main form .form-group .input:focus {
+  border-color: rgb(214, 167, 119);
+  background-color: #ffffff;
+}
+
+main form .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Radio button styles */
+main form .form-group.radio-container {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+main form .form-group.radio-container input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* File upload styling */
+main form .file-input {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+/* Submit button */
+main form button {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 0.6rem;
+  border: none;
+  outline: none;
+  background: rgb(214, 167, 119);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+main form button:hover {
+  background-color: rgb(185, 138, 90);
+  transform: translateY(-1px);
+}
+
+main form button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 768px) {
+ main {
+    width: 100%;
+    padding: 70px 15px 30px 15px; /* Offset spacing for Fixed Menu bars */
+  }
+
+  main form {
+    max-width: 100%;
+    padding: 15px;
+  } 
+}
