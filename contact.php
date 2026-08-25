@@ -85,6 +85,7 @@ if(isset($_POST['send'])){
           <option value="<?php echo 'Research Assistant';?>" <?= $subject=='Research Assistant'?'selected':''; ?>>Research Assistant</option>
           <option value="<?php echo 'Clarity Coach';?>" <?= $subject=='Clarity Coach'?'selected':''; ?>>Clarity Coach</option>
           <option value="<?php echo 'Speaking Enquiry';?>" <?= $subject=='Speaking Enquiry'?'selected':''; ?>>Speaking Enquiry</option>
+          <option value="<?php echo 'Order Book';?>" <?= $subject=='Order Book'?'selected':''; ?>>Order Book</option>
           <option value="<?php echo 'Other Services';?>" <?= $subject=='Other Services'?'selected':''; ?>>Other Services</option>
         </select><br>
         <textarea style="resize: none;" name="message" id="message" rows="10" placeholder="Type Message Here..." required><?php echo htmlspecialchars($message);?></textarea><br>

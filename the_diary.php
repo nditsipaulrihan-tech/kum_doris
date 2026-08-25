@@ -40,6 +40,7 @@ if(isset($_POST['send'])){
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" href="./assets/img/icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="./assets/css/style.css">
   <style>
     @import url(./assets/css/books.css);
@@ -63,7 +64,7 @@ if(isset($_POST['send'])){
           A Daughter's Tribute to the Mother Who Gave Everything She Never Got. It's available <b>Now in print and on Selar</b>
           <br>Author: Doris Mbeuh Kum</p>
           <button class="buy" data-link="https://selar.com/148147f1r7"><i class="fa-solid fa-shopping-bag"></i><b> Buy on Selar</b></button>
-          <button type="button" id="Open"><i class="fa-solid fa-book"></i><b> Order Physical Copy</b></button>         
+          <button type="button" id="Open" style="background: green;"><i class="fa-brands fa-whatsapp" ></i><b> Order Copy</b></button>         
         </div>
       </section>
 
