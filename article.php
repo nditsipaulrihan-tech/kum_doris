@@ -53,8 +53,8 @@ if (isset($_POST['send'])) {
     if (empty($_POST['comment']) || empty($_POST['info'])) {
         $error = "<span style='color: red;'>Input username and comment</span>";
     } else {
-        $user = mysqli_escape_string($conn, htmlspecialchars($_POST['info']));
-        $comm = mysqli_escape_string($conn, htmlspecialchars($_POST['comment']));
+        $user = mysqli_escape_string($conn, trim($_POST['info']));
+        $comm = mysqli_escape_string($conn, trim($_POST['comment']));
         
         $insert_sql = "INSERT INTO comments (post_id, username, p_com) VALUES (?, ?, ?)";
         $stmt_insert = mysqli_prepare($conn, $insert_sql);
