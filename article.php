@@ -153,7 +153,7 @@ mysqli_close($conn);
   
   <?php include('footer.html'); ?>
   
-  <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/main.js"></script>
   <script>
     // Toggle comment form visibility
 let comBtn = document.getElementById("come");
